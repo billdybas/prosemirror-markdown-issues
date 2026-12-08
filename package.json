@@ -1,0 +1,17 @@
+{
+  "name": "prosemirror-markdown-issues",
+  "private": true,
+  "description": "Failing tests reproducing prosemirror-markdown serializer bugs",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "markdown-it": "^15.0.3",
+    "prosemirror-markdown": "^1.14.1",
+    "prosemirror-model": "^1.25.13"
+  }
+}
